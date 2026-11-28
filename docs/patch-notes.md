@@ -9,3 +9,4 @@
 - patch 8 — beetle volt — memepad studio
 - patch 9 — beetle volt — memepad studio
 - patch 10 — beetle volt — memepad studio
+- patch 11 — beetle volt — memepad studio
