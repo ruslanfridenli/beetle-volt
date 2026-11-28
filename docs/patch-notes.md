@@ -5,3 +5,4 @@
 - patch 4 — beetle volt — memepad studio
 - patch 5 — beetle volt — memepad studio
 - patch 6 — beetle volt — memepad studio
+- patch 7 — beetle volt — memepad studio
